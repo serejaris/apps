@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дашборд - Статистика</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Статистика расходов</h1>
+            <div class="header-actions">
+                <nav class="main-nav">
+                    <a href="index.html" class="nav-link">
+                        <span class="nav-icon">🏠</span>
+                        <span>Главная</span>
+                    </a>
+                    <a href="dashboard.html" class="nav-link active">
+                        <span class="nav-icon">📊</span>
+                        <span>Дашборд</span>
+                    </a>
+                </nav>
+                <button onclick="loadStatistics()" class="btn btn-secondary">Обновить</button>
+            </div>
+        </header>
+
+        <section class="statistics-section">
+            <h2>Расходы по категориям</h2>
+            <div id="statisticsList"></div>
+        </section>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,6 @@
+node_modules/
+finance.db
+finance.db-journal
+*.log
+.DS_Store
+
